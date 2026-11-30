@@ -6,6 +6,9 @@
       "displayplacer"
       "elixir"
       "node"
+      "imagemagick"
+      "poppler"
+      "uv"
     ];
     taps = [ ];
     casks = [
@@ -35,12 +38,14 @@
       "font-lato"
       "font-libre-bodoni"
       "font-quicksand"
+      "font-fira-code-nerd-font"
       "spotify"
       "basictex"
       "thaw@beta"
       "lulu"
       "linear"
       "claude-code"
+      "libreoffice"
     ];
     onActivation = {
       cleanup = "zap";
