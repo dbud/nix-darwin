@@ -9,6 +9,7 @@
     "nix-clean" = "sudo nix-collect-garbage -d && nix-collect-garbage -d && nix-store --gc";
     nq = "networkQuality";
     nix-releases = "${pkgs.writeShellScriptBin "nix-releases" (builtins.readFile ./programs/nix-releases.sh)}/bin/nix-releases";
+    brew-extras = "${pkgs.writeShellScriptBin "brew-extras" (builtins.readFile ./programs/brew-extras.sh)}/bin/brew-extras";
   };
 
   environment.variables = {
