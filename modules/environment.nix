@@ -10,6 +10,7 @@
     nq = "networkQuality";
     nix-releases = "${pkgs.writeShellScriptBin "nix-releases" (builtins.readFile ./programs/nix-releases.sh)}/bin/nix-releases";
     brew-extras = "${pkgs.writeShellScriptBin "brew-extras" (builtins.readFile ./programs/brew-extras.sh)}/bin/brew-extras";
+    brew-notes = "${pkgs.writeShellScriptBin "brew-notes" (builtins.readFile ./programs/brew-notes.sh)}/bin/brew-notes";
   };
 
   environment.variables = {
