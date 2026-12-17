@@ -9,9 +9,11 @@
       "imagemagick"
       "poppler"
       "uv"
+      "jordond/tap/dfdu"
       "acsandmann/tap/rift"
     ];
     taps = [
+      "jordond/tap"
       "acsandmann/tap"
     ];
     casks = [
