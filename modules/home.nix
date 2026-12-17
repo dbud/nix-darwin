@@ -8,7 +8,7 @@
   home-manager.backupFileExtension = "backup";
 
   home-manager.users.dbud =
-    { ... }:
+    { config, ... }:
     {
       home.stateVersion = "26.05";
 
@@ -28,6 +28,11 @@
         ".zshrc".source = ./home/zshrc;
         ".config/ghostty/config".source = ./home/ghostty-config;
         ".config/starship.toml".source = ./home/starship.toml;
+
+        # Linked to the repo file rather than the store, because the rift
+        # Settings window writes to this file.
+        ".config/rift/config.toml".source =
+          config.lib.file.mkOutOfStoreSymlink "/Users/dbud/.config/nix-darwin/modules/home/rift.toml";
       };
     };
 }

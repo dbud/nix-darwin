@@ -1,6 +1,6 @@
 {
   services.yabai = {
-    enable = true; # until updated for macOS 26
+    enable = false; # replaced by rift, kept for now
     config = {
       layout = "bsp";
       top_padding = 16;

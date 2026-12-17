@@ -9,8 +9,11 @@
       "imagemagick"
       "poppler"
       "uv"
+      "acsandmann/tap/rift"
     ];
-    taps = [ ];
+    taps = [
+      "acsandmann/tap"
+    ];
     casks = [
       "readdle-spark"
       "karabiner-elements"
