@@ -33,6 +33,11 @@
         # Settings window writes to this file.
         ".config/rift/config.toml".source =
           config.lib.file.mkOutOfStoreSymlink "/Users/dbud/.config/nix-darwin/modules/home/rift.toml";
+
+        # Karabiner replaces karabiner.json on save, which breaks a link to the
+        # file itself, so the whole folder is linked instead.
+        ".config/karabiner".source =
+          config.lib.file.mkOutOfStoreSymlink "/Users/dbud/.config/nix-darwin/modules/home/karabiner";
       };
     };
 }
