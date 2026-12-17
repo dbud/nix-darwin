@@ -544,7 +544,6 @@ comb1 = "Alt + Shift"
 
 "Alt + 1" = { switch_to_workspace = 0 }
 "Alt + 2" = { switch_to_workspace = 1 }
-"Alt + 3" = { switch_to_workspace = 2 }
 "Alt + 4" = { switch_to_workspace = 3 }
 
 "comb1 + 1" = { move_window_to_workspace = 0 }
@@ -614,6 +613,7 @@ comb1 = "Alt + Shift"
 "Alt + Up" = "show_mission_control_all"
 "Ctrl + Up" = "show_mission_control_all"
 "Ctrl + Down" = "show_mission_control_current"
+"Alt + 3" = { switch_to_workspace = 2 }
 
 # Binding modes replace the active keymap until another mode is selected.
 # Keep all [keys] entries above the first [binding_modes.*] table: TOML table
