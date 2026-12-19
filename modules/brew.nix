@@ -51,6 +51,7 @@
       "linear"
       "claude-code"
       "libreoffice"
+      "onedrive"
     ];
     onActivation = {
       cleanup = "zap";
