@@ -49,7 +49,7 @@
       "thaw@beta"
       "lulu"
       "linear"
-      "claude-code"
+      "claude-code@latest"
       "libreoffice"
       "onedrive"
     ];
